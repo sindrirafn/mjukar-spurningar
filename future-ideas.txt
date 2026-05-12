@@ -1,0 +1,8 @@
+Future ideas to keep alive:
+- Favorites
+- Dark mode
+- Couples mode / alternate turns
+- Local history
+- Add your own questions from the phone
+- More categories
+- Gentle animations between questions
